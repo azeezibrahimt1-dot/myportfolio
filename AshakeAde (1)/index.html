@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ashakeade – Clothing</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#top">Ashakeade</a>
+<nav><a href="#shop">Shop</a><a href="#about">About</a><button class="cartbtn" id="openCart" aria-label="Open cart">Cart (<span id="count">0</span>)</button></nav>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<h1>Clothes cut from good cloth.</h1>
+<p>Shirts, dresses and traditional wear sewn from Ankara, Adire and plain cotton. Ready to wear or made to your size.</p>
+<a class="cta" href="#shop">Shop clothing</a>
+</div></section>
+<div class="wrap">
+<h2 id="shop">Our Gallery</h2>
+<div id="gallery"></div>
+<h2 id="about">About Ashakeade</h2>
+<section class="about">
+<p><strong>Good fabric first.</strong> We pick cloth for how it feels and how long it lasts, then cut it to fit well.</p>
+<p><strong>Made to measure.</strong> Send us your measurements and we will sew your size in about two weeks.</p>
+<p><strong>Delivery and returns.</strong> We deliver nationwide and take returns within 7 days if the item is unworn.</p>
+</section>
+</div>
+</main>
+<footer><div class="wrap">© 2026 Ashakeade. Sample store for portfolio demonstration.</div></footer>
+
+<aside id="drawer" aria-label="Cart">
+<button class="close" id="closeCart" aria-label="Close cart">×</button>
+<h2 style="margin:0">Your cart</h2>
+<div id="items"></div>
+<div class="total"><span>Total</span><span id="total">₦0</span></div>
+<button class="checkout" id="checkout">Place order</button>
+<div id="msg" role="status"></div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
